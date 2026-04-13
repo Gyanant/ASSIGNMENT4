@@ -1,0 +1,9 @@
+Scanning 127.0.0.1
+------------------------------
+Port 21: CLOSED
+Port 22: CLOSED
+Port 80: CLOSED
+Port 443: CLOSED
+------------------------------
+Total OPEN ports: 0
+Scan Duration: 0.00 seconds

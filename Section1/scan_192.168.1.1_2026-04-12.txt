@@ -1,0 +1,10 @@
+Scanning 192.168.1.1...
+Date: 2026-04-12
+-------------------------
+Port 21: CLOSED
+Port 22: CLOSED
+Port 80: CLOSED
+Port 443: OPEN
+Port 3306: CLOSED
+-------------------------
+Total OPEN ports: 1

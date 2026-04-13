@@ -1,0 +1,29 @@
+1. List all files (including hidden) in long format with human-readable sizes
+ls -lah
+
+2. Find all .txt files in your home directory and subdirectories
+find ~ -type f -name "*.txt"
+
+3. Display the last 20 lines of scan_results.txt
+tail -n 20 scan_results.txt
+
+4. Count how many lines contain the word "OPEN"
+grep -c "OPEN" scan_results.txt
+
+5. Create directory structure
+mkdir -p security/tools/scanners
+
+6. Make exploit.sh executable by everyone
+chmod +x exploit.sh
+
+7. Display current user, hostname, and current directory
+whoami && hostname && pwd
+
+8. Find files modified in last 7 days
+find . -type f -mtime -7
+
+9. Search for "password" in all files in current directory
+grep -rn "password" .
+
+10. Display system information
+uname -a
